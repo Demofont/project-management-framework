@@ -1,0 +1,102 @@
+{
+  "pack": "archimate",
+  "nodes": [
+    {
+      "id": "n-25",
+      "x": 96,
+      "y": 110,
+      "elementType": "Goal",
+      "label": "Launch configurator",
+      "ports": [
+        { "id": "p-26", "dir": "in", "accepts": "any" },
+        { "id": "p-27", "dir": "out", "accepts": "any" }
+      ],
+      "subModel": null
+    },
+    {
+      "id": "n-28",
+      "x": 370,
+      "y": 260,
+      "elementType": "Business Process",
+      "label": "Order handling",
+      "ports": [
+        { "id": "p-29", "dir": "in", "accepts": "any" },
+        { "id": "p-30", "dir": "out", "accepts": "any" }
+      ],
+      "subModel": {
+        "pack": "bpmn",
+        "nodes": [
+          {
+            "id": "n-10",
+            "x": 60,
+            "y": 210,
+            "elementType": "Start Event",
+            "label": "order received",
+            "ports": [
+              { "id": "p-11", "dir": "in", "accepts": "any" },
+              { "id": "p-12", "dir": "out", "accepts": "any" }
+            ],
+            "subModel": null
+          },
+          {
+            "id": "n-13",
+            "x": 200,
+            "y": 186,
+            "elementType": "Task",
+            "label": "Check order",
+            "ports": [
+              { "id": "p-14", "dir": "in", "accepts": "any" },
+              { "id": "p-15", "dir": "out", "accepts": "any" }
+            ],
+            "subModel": null
+          },
+          {
+            "id": "n-16",
+            "x": 452,
+            "y": 200,
+            "elementType": "Exclusive Gateway",
+            "label": "in stock?",
+            "ports": [
+              { "id": "p-17", "dir": "in", "accepts": "any" },
+              { "id": "p-18", "dir": "out", "accepts": "any" }
+            ],
+            "subModel": null
+          },
+          {
+            "id": "n-19",
+            "x": 600,
+            "y": 210,
+            "elementType": "End Event",
+            "label": "fulfilled",
+            "ports": [
+              { "id": "p-20", "dir": "in", "accepts": "any" },
+              { "id": "p-21", "dir": "out", "accepts": "any" }
+            ],
+            "subModel": null
+          }
+        ],
+        "rels": [
+          { "id": "r-22", "relationType": "Sequence Flow", "sourceNode": "n-10", "sourcePort": "p-12", "targetNode": "n-13", "targetPort": "p-14" },
+          { "id": "r-23", "relationType": "Sequence Flow", "sourceNode": "n-13", "sourcePort": "p-15", "targetNode": "n-16", "targetPort": "p-17" },
+          { "id": "r-24", "relationType": "Sequence Flow", "sourceNode": "n-16", "sourcePort": "p-18", "targetNode": "n-19", "targetPort": "p-20" }
+        ]
+      }
+    },
+    {
+      "id": "n-31",
+      "x": 680,
+      "y": 130,
+      "elementType": null,
+      "label": "blank node",
+      "ports": [
+        { "id": "p-32", "dir": "in", "accepts": "any" },
+        { "id": "p-33", "dir": "out", "accepts": "any" }
+      ],
+      "subModel": null
+    }
+  ],
+  "rels": [
+    { "id": "r-34", "relationType": "Realization", "sourceNode": "n-28", "sourcePort": "p-30", "targetNode": "n-25", "targetPort": "p-26" },
+    { "id": "r-35", "relationType": null, "sourceNode": "n-31", "sourcePort": "p-33", "targetNode": "n-25", "targetPort": "p-26" }
+  ]
+}

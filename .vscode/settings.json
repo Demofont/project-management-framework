@@ -1,0 +1,11 @@
+{
+  "chat.agentFilesLocations": {
+    "00 - AI Core/agents": true
+  },
+  "chat.instructionsFilesLocations": {
+    "00 - AI Core/instructions": true
+  },
+  "chat.agentSkillsLocations": {
+    "00 - AI Core/skills": true
+  }
+}

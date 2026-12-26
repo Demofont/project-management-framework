@@ -1,0 +1,38 @@
+{
+  "canvases": [
+    {
+      "id": "ex-canvas",
+      "title": "Weekend coffee cart",
+      "template": "bmc",
+      "currency": "€",
+      "version": 1,
+      "example": true,
+      "labels": { "blue": "Weekday", "pink": "Weekend" },
+      "segment": "",
+      "parent": null,
+      "createdAt": 1,
+      "updatedAt": 2
+    }
+  ],
+  "notes": [
+    { "id": "ex-1", "canvas": "ex-canvas", "block": "cs", "text": "Office workers within a ten-minute walk", "color": "blue", "status": "validated", "amount": null, "order": 1 },
+    { "id": "ex-2", "canvas": "ex-canvas", "block": "cs", "text": "Saturday market crowd", "color": "pink", "status": "assumption", "amount": null, "order": 2 },
+    { "id": "ex-3", "canvas": "ex-canvas", "block": "vp", "text": "Good coffee in under three minutes", "color": "yellow", "status": "validated", "amount": null, "order": 1 },
+    { "id": "ex-4", "canvas": "ex-canvas", "block": "vp", "text": "Pastry from the bakery next door", "color": "pink", "status": "assumption", "amount": null, "order": 2 },
+    { "id": "ex-5", "canvas": "ex-canvas", "block": "ch", "text": "Morning slot outside the station", "color": "blue", "status": "assumption", "amount": null, "order": 1 },
+    { "id": "ex-6", "canvas": "ex-canvas", "block": "ch", "text": "Saturday stall on the market row", "color": "pink", "status": "validated", "amount": null, "order": 2 },
+    { "id": "ex-7", "canvas": "ex-canvas", "block": "cr", "text": "Remember weekday regulars by name", "color": "blue", "status": "assumption", "amount": null, "order": 1 },
+    { "id": "ex-8", "canvas": "ex-canvas", "block": "cr", "text": "Stamp card, the tenth coffee free", "color": "yellow", "status": "assumption", "amount": null, "order": 2 },
+    { "id": "ex-9", "canvas": "ex-canvas", "block": "rev", "text": "Espresso and filter, about forty a day", "color": "green", "status": "validated", "amount": 3600, "order": 1 },
+    { "id": "ex-10", "canvas": "ex-canvas", "block": "rev", "text": "Pastry add-on", "color": "pink", "status": "assumption", "amount": 640, "order": 2 },
+    { "id": "ex-11", "canvas": "ex-canvas", "block": "kr", "text": "One reliable espresso machine", "color": "yellow", "status": "assumption", "amount": null, "order": 1 },
+    { "id": "ex-12", "canvas": "ex-canvas", "block": "kr", "text": "Two people who can run the stall", "color": "yellow", "status": "assumption", "amount": null, "order": 2 },
+    { "id": "ex-13", "canvas": "ex-canvas", "block": "ka", "text": "Pull the same shot every time", "color": "yellow", "status": "validated", "amount": null, "order": 1 },
+    { "id": "ex-14", "canvas": "ex-canvas", "block": "ka", "text": "Pick up beans from the roaster", "color": "yellow", "status": "assumption", "amount": null, "order": 2 },
+    { "id": "ex-15", "canvas": "ex-canvas", "block": "kp", "text": "Local roaster on thirty-day terms", "color": "yellow", "status": "validated", "amount": null, "order": 1 },
+    { "id": "ex-16", "canvas": "ex-canvas", "block": "kp", "text": "Market organiser, seasonal pitch", "color": "pink", "status": "assumption", "amount": null, "order": 2 },
+    { "id": "ex-17", "canvas": "ex-canvas", "block": "cost", "text": "Beans, milk and cups", "color": "orange", "status": "assumption", "amount": 1400, "order": 1 },
+    { "id": "ex-18", "canvas": "ex-canvas", "block": "cost", "text": "Pitch fee", "color": "orange", "status": "assumption", "amount": 220, "order": 2 },
+    { "id": "ex-19", "canvas": "ex-canvas", "block": "cost", "text": "Wages for two", "color": "orange", "status": "assumption", "amount": 1600, "order": 3 }
+  ]
+}
